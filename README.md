@@ -18,6 +18,16 @@
 <table>
 <tr>
 <td>
+<a href="https://github.com/suadalam/town-lens"><b>town lens</b></a> · <a href="https://town-lens.vercel.app">visit</a>
+<code>typescript</code> <code>react</code> <code>maplibre</code> <code>python</code> <code>swift</code>
+<br>
+<b>won k-dub hacks 2026</b>
+<br>
+turns nasa-isro nisar radar passes into plain-spanish wetland updates for caño negro, costa rica, and a checked un sdg 6.6.1 record for the agency that protects it. web app, iphone app and data pipeline
+</td>
+</tr>
+<tr>
+<td>
 <a href="https://github.com/suadalam/CramClub"><b>cram club</b></a> · <a href="https://cramclub.study">visit</a>
 <code>typescript</code> <code>next.js</code> <code>three.js</code> <code>colyseus</code> <code>gemini</code>
 <br>
