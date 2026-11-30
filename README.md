@@ -49,7 +49,7 @@ built for UofTHacks hack-or-treat. ios app that lidar-scans a room and furnishes
 <br>
 <b>10m+ visits · 44k favorites · 10k peak concurrent players</b>
 <br>
-sealcoating game. about 69k lines of luau, including a client-side fluid simulation that is profiled and tested for mass conservation
+sealcoating game, sold for five figures. about 69k lines of luau, including a client-side fluid simulation that is profiled and tested for mass conservation
 </td>
 </tr>
 <tr>
@@ -59,9 +59,16 @@ sealcoating game. about 69k lines of luau, including a client-side fluid simulat
 <br>
 <b>338k visits · 2.3k favorites · 200 peak concurrent players</b>
 <br>
-roblox game about painting houses
+roblox game about painting houses, sold for five figures
 </td>
 </tr>
+</table>
+
+<details>
+<summary><b>more roblox games</b></summary>
+<br>
+
+<table>
 <tr>
 <td>
 <a href="https://github.com/suadalam/clean-the-beach"><b>clean the beach</b></a> · <a href="https://www.roblox.com/games/98491176124242">play</a>
@@ -123,6 +130,8 @@ anime fighting game with combat, perks, emotes and a shop
 </td>
 </tr>
 </table>
+
+</details>
 
 ### stack
 
