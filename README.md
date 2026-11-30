@@ -44,7 +44,7 @@ built for UofTHacks hack-or-treat. ios app that lidar-scans a room and furnishes
 </tr>
 <tr>
 <td>
-<a href="https://www.roblox.com/games/120014184236770"><b>seal a driveway</b></a>
+<a href="https://www.roblox.com/games/120014184236770"><b>seal a driveway</b></a> · <a href="https://www.roblox.com/games/120014184236770">play</a>
 <code>luau</code> <code>roblox</code> <code>rojo</code>
 <br>
 <b>10m+ visits · 44k favorites · 10k peak concurrent players</b>
@@ -54,7 +54,7 @@ sealcoating game. about 69k lines of luau, including a client-side fluid simulat
 </tr>
 <tr>
 <td>
-<a href="https://www.roblox.com/games/118564698121472"><b>paint a house</b></a>
+<a href="https://www.roblox.com/games/118564698121472"><b>paint a house</b></a> · <a href="https://www.roblox.com/games/118564698121472">play</a>
 <code>luau</code> <code>roblox</code> <code>rojo</code>
 <br>
 <b>338k visits · 2.3k favorites · 200 peak concurrent players</b>
