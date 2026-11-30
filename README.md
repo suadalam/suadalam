@@ -49,7 +49,7 @@ built for UofTHacks hack-or-treat. ios app that lidar-scans a room and furnishes
 <br>
 <b>10m+ visits · 44k favorites · 10k peak concurrent players</b>
 <br>
-sealcoating game, sold to a roblox studio for five figures. about 69k lines of luau, including a client-side fluid simulation that is profiled and tested for mass conservation
+sealcoating game, <b>sold to a roblox studio for &#36;11,000+</b>. about 69k lines of luau, including a client-side fluid simulation that is profiled and tested for mass conservation
 </td>
 </tr>
 <tr>
@@ -59,7 +59,7 @@ sealcoating game, sold to a roblox studio for five figures. about 69k lines of l
 <br>
 <b>338k visits · 2.3k favorites · 200 peak concurrent players</b>
 <br>
-roblox game about painting houses, sold to a roblox studio for five figures
+roblox game about painting houses, <b>sold to a roblox studio for &#36;11,000+</b>
 </td>
 </tr>
 </table>
